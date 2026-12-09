@@ -1,6 +1,18 @@
-# Customer Ticket Agent
+# Customer Ticket Agent — AI Support with Human Handoff
 
-A customer-success desk for Qualitative AI Studio. Customers use the **Get help** panel inside the Studio to ask questions or describe a problem. The assistant offers grounded guidance and creates a ticket when support needs to follow up. Support staff see a prioritized queue, the conversation, a diagnosis and the next action.
+An integrated support desk for **Qualitative AI Studio** that connects grounded AI assistance to a human-owned ticket workflow. Researchers ask for help inside the Studio; support staff receive a prioritized queue with the conversation, diagnosis, and next action.
+
+## Why this project stands out
+
+The application goes beyond a chat interface: it models severity, durable conversations, identity boundaries, staff assignment, internal notes, concurrency, and a user-requested human handoff.
+
+- Product documentation and source provenance ground support answers.
+- Deterministic triage rules make priority decisions inspectable.
+- Customer and staff access are handled separately on the server.
+- A handoff preserves the existing ticket and pauses AI replies.
+- The local test suite exercises D1 behavior without paid model calls.
+
+For a quick review, watch a demo below, inspect [triage logic](core.mjs) and [authentication](auth.mjs), then read [the tests](test.mjs).
 
 ## Video demos
 
@@ -51,7 +63,7 @@ Tests run in Miniflare/D1 and cover authentication, cookie security, rejection o
 
 The support dashboard has an independent Cloudflare Access staff identity. Approved staff receive an email code through the support login gateway at `/staff-login`. The Worker verifies the token's signature, issuer, audience, expiry and approved staff email. Its HttpOnly `__Host-qual_support_staff` cookie is separate from researcher cookies. Qual AI researcher sessions and browser-supplied role or identity headers do not grant dashboard access. Signing out of support does not sign out the research app.
 
-`support-access-plan.json` contains the exact proposed Access configuration. Provision the free-only Access organization and login-route application, then set `SUPPORT_AUTH_DOMAIN` and `SUPPORT_ACCESS_AUD` to their returned values before deploying this revision. Do not configure an account-wide deny policy. The existing customer bridge is outside the staff-login route and retains its server-secret protection.
+Review `auth.mjs` and the deployment configuration when provisioning Cloudflare Access. Set `SUPPORT_AUTH_DOMAIN` and `SUPPORT_ACCESS_AUD` from the actual Access application before enabling staff login. Keep customer-bridge and staff authorization boundaries separate.
 
 For schema updates, edit `db-schema.ts`, run `npm run db:generate`, review the new SQL and apply only unapplied migrations to the configured D1 database. Applied migration files are immutable. The initial migration is `drizzle/0000_giant_midnight.sql`.
 
@@ -74,7 +86,7 @@ These are routing recommendations, not confirmed incident classifications or res
 
 ## Migration from Sites
 
-Existing conversations, tickets, messages, activity, idempotency records and legacy staff records are copied to the user-owned Cloudflare D1 database and verified before the Studio connection changes. Legacy staff rows are retained for history; current staff authorization uses the verified Studio email allowlist. Migration does not delete the source database.
+Existing conversations, tickets, messages, activity, idempotency records and legacy staff records are copied to the user-owned Cloudflare D1 database and verified before the Studio connection changes. Legacy staff rows are retained for history; current staff authorization uses the independent Cloudflare Access identity described above. Migration does not delete the source database.
 
 OpenAI calls use a bounded history window, token limit and timeout. OpenAI API usage is billed separately from hosting and database allowances.
 
