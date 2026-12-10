@@ -12,3 +12,6 @@ dist/
 .wrangler/
 .local/
 *.tar.gz
+
+# Optional live evaluation candidates may contain sensitive operator-supplied text.
+evals/results/

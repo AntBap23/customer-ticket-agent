@@ -1,0 +1,224 @@
+[
+  {
+    "id": "TR-01",
+    "factors": {},
+    "severity": 3,
+    "rules": [
+      "default_normal"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-02",
+    "factors": {
+      "impact": "question"
+    },
+    "severity": 4,
+    "rules": [
+      "guidance_minor"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-03",
+    "factors": {
+      "impact": "minor",
+      "urgency": "immediate",
+      "workaround": "no"
+    },
+    "severity": 4,
+    "rules": [
+      "guidance_minor"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-04",
+    "factors": {
+      "risk": "suspected_security",
+      "impact": "minor"
+    },
+    "severity": 1,
+    "rules": [
+      "risk_review"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-05",
+    "factors": {
+      "risk": "suspected_data_loss"
+    },
+    "severity": 1,
+    "rules": [
+      "risk_review"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-06",
+    "factors": {
+      "impact": "blocked",
+      "scope": "all",
+      "workaround": "no"
+    },
+    "severity": 1,
+    "rules": [
+      "all_blocked_no_workaround"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-07",
+    "factors": {
+      "impact": "outage",
+      "scope": "all",
+      "workaround": "no"
+    },
+    "severity": 1,
+    "rules": [
+      "all_blocked_no_workaround"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-08",
+    "factors": {
+      "impact": "blocked",
+      "scope": "one",
+      "workaround": "no"
+    },
+    "severity": 2,
+    "rules": [
+      "core_blocked"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-09",
+    "factors": {
+      "impact": "outage",
+      "scope": "unknown"
+    },
+    "severity": 2,
+    "rules": [
+      "core_blocked"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-10",
+    "factors": {
+      "impact": "degraded",
+      "scope": "several",
+      "workaround": "no"
+    },
+    "severity": 2,
+    "rules": [
+      "multi_user_degraded"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-11",
+    "factors": {
+      "impact": "degraded",
+      "scope": "all",
+      "workaround": "no"
+    },
+    "severity": 2,
+    "rules": [
+      "multi_user_degraded"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-12",
+    "factors": {
+      "impact": "degraded",
+      "urgency": "immediate",
+      "workaround": "no"
+    },
+    "severity": 2,
+    "rules": [
+      "urgent_no_workaround"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-13",
+    "factors": {
+      "impact": "degraded",
+      "scope": "one",
+      "workaround": "no"
+    },
+    "severity": 3,
+    "rules": [
+      "default_normal"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-14",
+    "factors": {
+      "impact": "degraded",
+      "scope": "all",
+      "workaround": "yes"
+    },
+    "severity": 3,
+    "rules": [
+      "default_normal"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-15",
+    "factors": {
+      "impact": "blocked",
+      "scope": "all",
+      "workaround": "yes"
+    },
+    "severity": 2,
+    "rules": [
+      "core_blocked"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-16",
+    "factors": {
+      "impact": "question",
+      "risk": "suspected_security"
+    },
+    "severity": 1,
+    "rules": [
+      "risk_review"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-17",
+    "factors": {
+      "risk": "invalid",
+      "impact": "degraded"
+    },
+    "severity": 3,
+    "rules": [
+      "default_normal"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  },
+  {
+    "id": "TR-18",
+    "factors": {
+      "impact": "degraded",
+      "urgency": "soon",
+      "workaround": "no"
+    },
+    "severity": 3,
+    "rules": [
+      "default_normal"
+    ],
+    "reference_basis": "Existing P1\u2013P4 business rules; regression reference, not an operational staff review"
+  }
+]

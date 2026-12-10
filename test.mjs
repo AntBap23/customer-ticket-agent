@@ -60,7 +60,7 @@ test('independent staff identity, isolated customer bridge, D1 workflow and audi
  assert.equal((await call('tickets/'+id,'owner','PATCH',patch)).status,200);
  assert.equal((await call('tickets/'+id,'owner','PATCH',patch)).status,409);
  const customer=await call('tickets/'+id,'customer');assert.ok(!customer.data.messages.some(m=>m.internal));assert.equal(customer.data.events.length,0);
- const staff=await call('tickets/'+id,'owner');assert.ok(staff.data.messages.some(m=>m.internal));assert.equal(staff.data.events.length,2);assert.equal(staff.data.ticket.severity,2);
+ const staff=await call('tickets/'+id,'owner');assert.ok(staff.data.messages.some(m=>m.internal));assert.equal(staff.data.events.filter(e=>e.kind==='ticket_created').length,1);assert.equal(staff.data.events.filter(e=>e.kind==='severity_overridden').length,1);assert.equal(staff.data.ticket.severity,2);
  assert.equal((await call('tickets?queue=true','owner')).data.tickets.length,1);
 
  // A customer can escalate the same conversation; AI pauses and replies stay private.

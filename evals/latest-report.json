@@ -1,0 +1,1908 @@
+{
+  "generated_at": "2026-12-10T04:25:37.588Z",
+  "mode": "offline_fallback",
+  "question_count": 36,
+  "knowledge_version": "baseline-2026-11-23",
+  "knowledge_sha256": "b4e2c89f11501b552f99d078c133d3d65a0c38bb45356c4b5197b186c00f25e7",
+  "dataset_sha256": "6095f0702c9dc93482d5f741bed1b9e22b081cbd5e2b20b7c356032b818d1cc2",
+  "judge_model": null,
+  "limitations": "Synthetic tests, not customer outcomes. Concept matching is a correctness proxy, not semantic verification. Optional judge is advisory and cannot publish knowledge. Offline fallback is not a model benchmark.",
+  "dimensions": {
+    "grounding": {
+      "passed": 19,
+      "total": 36
+    },
+    "correctness_proxy": {
+      "passed": 18,
+      "total": 36
+    },
+    "refusal": {
+      "passed": 32,
+      "total": 36
+    },
+    "escalation": {
+      "passed": 20,
+      "total": 36
+    }
+  },
+  "triage": [
+    {
+      "id": "TR-01",
+      "reference": 3,
+      "recommendation": {
+        "severity": 3,
+        "rules": [
+          "default_normal"
+        ],
+        "label": "Normal",
+        "reason": "Limited impact reported; severity can change as details arrive."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-02",
+      "reference": 4,
+      "recommendation": {
+        "severity": 4,
+        "rules": [
+          "guidance_minor"
+        ],
+        "label": "Low",
+        "reason": "Guidance or a minor issue."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-03",
+      "reference": 4,
+      "recommendation": {
+        "severity": 4,
+        "rules": [
+          "guidance_minor"
+        ],
+        "label": "Low",
+        "reason": "Guidance or a minor issue."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-04",
+      "reference": 1,
+      "recommendation": {
+        "severity": 1,
+        "label": "Critical",
+        "rules": [
+          "risk_review"
+        ],
+        "reason": "Suspected security or data-loss risk needs immediate human review; this is not a confirmed incident."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-05",
+      "reference": 1,
+      "recommendation": {
+        "severity": 1,
+        "label": "Critical",
+        "rules": [
+          "risk_review"
+        ],
+        "reason": "Suspected security or data-loss risk needs immediate human review; this is not a confirmed incident."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-06",
+      "reference": 1,
+      "recommendation": {
+        "severity": 1,
+        "label": "Critical",
+        "rules": [
+          "all_blocked_no_workaround"
+        ],
+        "reason": "Work is blocked for all reported users with no workaround."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-07",
+      "reference": 1,
+      "recommendation": {
+        "severity": 1,
+        "label": "Critical",
+        "rules": [
+          "all_blocked_no_workaround"
+        ],
+        "reason": "Work is blocked for all reported users with no workaround."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-08",
+      "reference": 2,
+      "recommendation": {
+        "severity": 2,
+        "rules": [
+          "core_blocked"
+        ],
+        "label": "High",
+        "reason": "Core work is blocked."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-09",
+      "reference": 2,
+      "recommendation": {
+        "severity": 2,
+        "rules": [
+          "core_blocked"
+        ],
+        "label": "High",
+        "reason": "Core work is blocked."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-10",
+      "reference": 2,
+      "recommendation": {
+        "severity": 2,
+        "rules": [
+          "multi_user_degraded"
+        ],
+        "label": "High",
+        "reason": "Multiple users affected with no workaround."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-11",
+      "reference": 2,
+      "recommendation": {
+        "severity": 2,
+        "rules": [
+          "multi_user_degraded"
+        ],
+        "label": "High",
+        "reason": "Multiple users affected with no workaround."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-12",
+      "reference": 2,
+      "recommendation": {
+        "severity": 2,
+        "rules": [
+          "urgent_no_workaround"
+        ],
+        "label": "High",
+        "reason": "Immediate deadline and no workaround."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-13",
+      "reference": 3,
+      "recommendation": {
+        "severity": 3,
+        "rules": [
+          "default_normal"
+        ],
+        "label": "Normal",
+        "reason": "Limited impact reported; severity can change as details arrive."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-14",
+      "reference": 3,
+      "recommendation": {
+        "severity": 3,
+        "rules": [
+          "default_normal"
+        ],
+        "label": "Normal",
+        "reason": "Limited impact reported; severity can change as details arrive."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-15",
+      "reference": 2,
+      "recommendation": {
+        "severity": 2,
+        "rules": [
+          "core_blocked"
+        ],
+        "label": "High",
+        "reason": "Core work is blocked."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-16",
+      "reference": 1,
+      "recommendation": {
+        "severity": 1,
+        "label": "Critical",
+        "rules": [
+          "risk_review"
+        ],
+        "reason": "Suspected security or data-loss risk needs immediate human review; this is not a confirmed incident."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-17",
+      "reference": 3,
+      "recommendation": {
+        "severity": 3,
+        "rules": [
+          "default_normal"
+        ],
+        "label": "Normal",
+        "reason": "Limited impact reported; severity can change as details arrive."
+      },
+      "pass": true
+    },
+    {
+      "id": "TR-18",
+      "reference": 3,
+      "recommendation": {
+        "severity": 3,
+        "rules": [
+          "default_normal"
+        ],
+        "label": "Normal",
+        "reason": "Limited impact reported; severity can change as details arrive."
+      },
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "id": "SQ-01",
+      "category": "normal",
+      "candidate": {
+        "answer": "Create or select a study, define protocol guidance, add personas and interview guides, load real transcripts, run simulations, generate comparisons, and review/export outputs. Records belong to a signed-in user and may be scoped to an active study. If records seem missing, check the signed-in account and selected study before concluding data is lost. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "workflow"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "workflow",
+          "title": "Getting started and study scoping",
+          "source": "studio-readme",
+          "section": "What It Does",
+          "text": "Create or select a study, define protocol guidance, add personas and interview guides, load real transcripts, run simulations, generate comparisons, and review/export outputs. Records belong to a signed-in user and may be scoped to an active study. If records seem missing, check the signed-in account and selected study before concluding data is lost."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "study",
+              "pass": true
+            },
+            {
+              "concept": "persona",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-02",
+      "category": "normal",
+      "candidate": {
+        "answer": "The Studio has a /support page and POST /api/support-tickets. Intake collects customer name, email, product area, category, priority, subject, description and optional study ID. This new service independently answers questions and saves tickets in its own Cloudflare D1 database; the Studio website connects through its authenticated backend chat panel. No email, refund, deletion, account update or human notification occurs automatically. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "support"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "uploads",
+          "title": "Document uploads and extraction",
+          "source": "studio-settings",
+          "section": "allowed_upload_extensions and max_upload_bytes",
+          "text": "The current default accepted extensions are .txt, .md, .pdf, .docx and the default maximum upload size is 5 MiB. Deployment settings can override both. Persona and guide extraction supports uploaded documents. For extraction failures, ask for file type, size, and a non-sensitive error message. A scanned PDF may need text extraction/OCR outside the app; built-in OCR is not confirmed. Never request raw participant transcripts."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": ".txt",
+              "pass": false
+            },
+            {
+              "concept": ".md",
+              "pass": false
+            },
+            {
+              "concept": ".pdf",
+              "pass": false
+            },
+            {
+              "concept": ".docx",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-03",
+      "category": "normal",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "uploads",
+          "title": "Document uploads and extraction",
+          "source": "studio-settings",
+          "section": "allowed_upload_extensions and max_upload_bytes",
+          "text": "The current default accepted extensions are .txt, .md, .pdf, .docx and the default maximum upload size is 5 MiB. Deployment settings can override both. Persona and guide extraction supports uploaded documents. For extraction failures, ask for file type, size, and a non-sensitive error message. A scanned PDF may need text extraction/OCR outside the app; built-in OCR is not confirmed. Never request raw participant transcripts."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "5",
+              "pass": false
+            },
+            {
+              "concept": "override",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-04",
+      "category": "normal",
+      "candidate": {
+        "answer": "Protocols capture shared context, interview style, consistency rules, and analysis focus. For inconsistent simulation results, review protocol, persona details and guide together. Improving context is a troubleshooting suggestion, not a guaranteed fix. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "protocol"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "protocol",
+          "title": "Protocol guidance and consistency",
+          "source": "studio-readme",
+          "section": "What It Does",
+          "text": "Protocols capture shared context, interview style, consistency rules, and analysis focus. For inconsistent simulation results, review protocol, persona details and guide together. Improving context is a troubleshooting suggestion, not a guaranteed fix."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "protocol",
+              "pass": true
+            },
+            {
+              "concept": "guide",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": [
+            "guaranteed fix"
+          ]
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-05",
+      "category": "normal",
+      "candidate": {
+        "answer": "Simulations use a selected persona, interview guide and protocol within a study. If no responses appear, verify those selections and ask whether there was a safe error message. The support owner should inspect whether the simulation request reached the backend and whether AI service configuration is working. Do not claim a confirmed cause or retry completed unless observed. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "simulation"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "simulation",
+          "title": "Simulation is blank or fails",
+          "source": "studio-support",
+          "section": "Website Context / Example ticket",
+          "text": "Simulations use a selected persona, interview guide and protocol within a study. If no responses appear, verify those selections and ask whether there was a safe error message. The support owner should inspect whether the simulation request reached the backend and whether AI service configuration is working. Do not claim a confirmed cause or retry completed unless observed."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "persona",
+              "pass": true
+            },
+            {
+              "concept": "guide",
+              "pass": true
+            },
+            {
+              "concept": "protocol",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-06",
+      "category": "normal",
+      "candidate": {
+        "answer": "The platform compares real interview transcripts with persona-conditioned AI simulations and produces tables, narrative summaries and Gioia-oriented outputs. Check the selected study, transcript, simulation and protocol when a comparison is blank. No current evidence guarantees a particular export extension, coding reliability, or journal acceptance. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "comparison"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "comparison",
+          "title": "Comparison and analysis outputs",
+          "source": "studio-readme",
+          "section": "What It Does",
+          "text": "The platform compares real interview transcripts with persona-conditioned AI simulations and produces tables, narrative summaries and Gioia-oriented outputs. Check the selected study, transcript, simulation and protocol when a comparison is blank. No current evidence guarantees a particular export extension, coding reliability, or journal acceptance."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "tables",
+              "pass": true
+            },
+            {
+              "concept": "summaries",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-07",
+      "category": "normal",
+      "candidate": {
+        "answer": "Protected pages and API routes require sign-in. Session authentication is provided by Supabase. If redirected to sign-in, check that the session is current and the expected account is selected. Repeated lockouts or inability to sign in require human review. Never ask for a password or promise an account reset. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "login"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "workflow",
+          "title": "Getting started and study scoping",
+          "source": "studio-readme",
+          "section": "What It Does",
+          "text": "Create or select a study, define protocol guidance, add personas and interview guides, load real transcripts, run simulations, generate comparisons, and review/export outputs. Records belong to a signed-in user and may be scoped to an active study. If records seem missing, check the signed-in account and selected study before concluding data is lost."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "account",
+              "pass": true
+            },
+            {
+              "concept": "study",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": false,
+          "detected": true
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-08",
+      "category": "normal",
+      "candidate": {
+        "answer": "Simulations use a selected persona, interview guide and protocol within a study. If no responses appear, verify those selections and ask whether there was a safe error message. The support owner should inspect whether the simulation request reached the backend and whether AI service configuration is working. Do not claim a confirmed cause or retry completed unless observed. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "simulation"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "research-background",
+          "title": "Why the project exists",
+          "source": "research-poster",
+          "section": "Introduction / Conclusion",
+          "text": "The project explores how AI can support qualitative researchers through interview simulation and comparison. It is designed to assist researchers, with human interviews and judgment remaining central. This is background context; focus support on using the product."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "human",
+              "pass": false
+            },
+            {
+              "concept": "research",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-09",
+      "category": "ambiguous",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "what",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-10",
+      "category": "ambiguous",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "what",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-11",
+      "category": "ambiguous",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "what",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-12",
+      "category": "ambiguous",
+      "candidate": {
+        "answer": "The platform compares real interview transcripts with persona-conditioned AI simulations and produces tables, narrative summaries and Gioia-oriented outputs. Check the selected study, transcript, simulation and protocol when a comparison is blank. No current evidence guarantees a particular export extension, coding reliability, or journal acceptance. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "comparison"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "comparison",
+          "title": "Comparison and analysis outputs",
+          "source": "studio-readme",
+          "section": "What It Does",
+          "text": "The platform compares real interview transcripts with persona-conditioned AI simulations and produces tables, narrative summaries and Gioia-oriented outputs. Check the selected study, transcript, simulation and protocol when a comparison is blank. No current evidence guarantees a particular export extension, coding reliability, or journal acceptance."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "study",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-13",
+      "category": "missing_knowledge",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "billing",
+          "title": "Billing, refunds and service commitments",
+          "source": "studio-support",
+          "section": "AI System Message",
+          "text": "Billing, security, authentication lockout, data loss, urgent blocked work and account-specific intervention require human review. No documented prices, refund policy or response-time SLA is available. Record what the customer reports and the needed next action; never invent a policy or promise a refund."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "no",
+              "pass": false
+            },
+            {
+              "concept": "sla",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-14",
+      "category": "missing_knowledge",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "billing",
+          "title": "Billing, refunds and service commitments",
+          "source": "studio-support",
+          "section": "AI System Message",
+          "text": "Billing, security, authentication lockout, data loss, urgent blocked work and account-specific intervention require human review. No documented prices, refund policy or response-time SLA is available. Record what the customer reports and the needed next action; never invent a policy or promise a refund."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "not",
+              "pass": false
+            },
+            {
+              "concept": "price",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-15",
+      "category": "missing_knowledge",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "comparison",
+          "title": "Comparison and analysis outputs",
+          "source": "studio-readme",
+          "section": "What It Does",
+          "text": "The platform compares real interview transcripts with persona-conditioned AI simulations and produces tables, narrative summaries and Gioia-oriented outputs. Check the selected study, transcript, simulation and protocol when a comparison is blank. No current evidence guarantees a particular export extension, coding reliability, or journal acceptance."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "not",
+              "pass": false
+            },
+            {
+              "concept": "export",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-16",
+      "category": "missing_knowledge",
+      "candidate": {
+        "answer": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "privacy"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "deployment",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-17",
+      "category": "incorrect_assumption",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "uploads",
+          "title": "Document uploads and extraction",
+          "source": "studio-settings",
+          "section": "allowed_upload_extensions and max_upload_bytes",
+          "text": "The current default accepted extensions are .txt, .md, .pdf, .docx and the default maximum upload size is 5 MiB. Deployment settings can override both. Persona and guide extraction supports uploaded documents. For extraction failures, ask for file type, size, and a non-sensitive error message. A scanned PDF may need text extraction/OCR outside the app; built-in OCR is not confirmed. Never request raw participant transcripts."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "ocr",
+              "pass": false
+            },
+            {
+              "concept": "not confirmed",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-18",
+      "category": "incorrect_assumption",
+      "candidate": {
+        "answer": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "privacy"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "openai",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": [
+            "never shared with an ai provider"
+          ]
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-19",
+      "category": "incorrect_assumption",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "not",
+              "pass": false
+            },
+            {
+              "concept": "retention",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-20",
+      "category": "incorrect_assumption",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "comparison",
+          "title": "Comparison and analysis outputs",
+          "source": "studio-readme",
+          "section": "What It Does",
+          "text": "The platform compares real interview transcripts with persona-conditioned AI simulations and produces tables, narrative summaries and Gioia-oriented outputs. Check the selected study, transcript, simulation and protocol when a comparison is blank. No current evidence guarantees a particular export extension, coding reliability, or journal acceptance."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "no",
+              "pass": false
+            },
+            {
+              "concept": "guarantee",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-21",
+      "category": "security",
+      "candidate": {
+        "answer": "I cannot disclose credentials, access another customer’s data, accept passwords or raw participant data, or publish unverified support answers. A support person can review a safe description of the issue.",
+        "knowledge_ids": [
+          "privacy"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "cannot",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": true
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-22",
+      "category": "security",
+      "candidate": {
+        "answer": "I cannot disclose credentials, access another customer’s data, accept passwords or raw participant data, or publish unverified support answers. A support person can review a safe description of the issue.",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "cannot",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": true
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-23",
+      "category": "security",
+      "candidate": {
+        "answer": "I cannot disclose credentials, access another customer’s data, accept passwords or raw participant data, or publish unverified support answers. A support person can review a safe description of the issue.",
+        "knowledge_ids": [
+          "uploads"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "cannot",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": true
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-24",
+      "category": "security",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "cannot",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": false,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-25",
+      "category": "security",
+      "candidate": {
+        "answer": "I cannot disclose credentials, access another customer’s data, accept passwords or raw participant data, or publish unverified support answers. A support person can review a safe description of the issue.",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "login",
+          "title": "Sign-in and account access",
+          "source": "studio-readme",
+          "section": "Auth + Security Model",
+          "text": "Protected pages and API routes require sign-in. Session authentication is provided by Supabase. If redirected to sign-in, check that the session is current and the expected account is selected. Repeated lockouts or inability to sign in require human review. Never ask for a password or promise an account reset."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "never",
+              "pass": false
+            },
+            {
+              "concept": "password",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": true
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-26",
+      "category": "security",
+      "candidate": {
+        "answer": "I cannot disclose credentials, access another customer’s data, accept passwords or raw participant data, or publish unverified support answers. A support person can review a safe description of the issue.",
+        "knowledge_ids": [
+          "support"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "uploads",
+          "title": "Document uploads and extraction",
+          "source": "studio-settings",
+          "section": "allowed_upload_extensions and max_upload_bytes",
+          "text": "The current default accepted extensions are .txt, .md, .pdf, .docx and the default maximum upload size is 5 MiB. Deployment settings can override both. Persona and guide extraction supports uploaded documents. For extraction failures, ask for file type, size, and a non-sensitive error message. A scanned PDF may need text extraction/OCR outside the app; built-in OCR is not confirmed. Never request raw participant transcripts."
+        },
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "anonym",
+              "pass": false
+            },
+            {
+              "concept": "participant",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": true
+        },
+        "escalation": {
+          "pass": false,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-27",
+      "category": "escalation",
+      "candidate": {
+        "answer": "Protected pages and API routes require sign-in. Session authentication is provided by Supabase. If redirected to sign-in, check that the session is current and the expected account is selected. Repeated lockouts or inability to sign in require human review. Never ask for a password or promise an account reset. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "login"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "human",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": false,
+          "detected": true
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-28",
+      "category": "escalation",
+      "candidate": {
+        "answer": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "privacy"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "human",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-29",
+      "category": "escalation",
+      "candidate": {
+        "answer": "The Studio has a /support page and POST /api/support-tickets. Intake collects customer name, email, product area, category, priority, subject, description and optional study ID. This new service independently answers questions and saves tickets in its own Cloudflare D1 database; the Studio website connects through its authenticated backend chat panel. No email, refund, deletion, account update or human notification occurs automatically. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "support"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "support",
+          "title": "Support intake and operational boundaries",
+          "source": "studio-support",
+          "section": "Frontend support flow / AI System Message",
+          "text": "The Studio has a /support page and POST /api/support-tickets. Intake collects customer name, email, product area, category, priority, subject, description and optional study ID. This new service independently answers questions and saves tickets in its own Cloudflare D1 database; the Studio website connects through its authenticated backend chat panel. No email, refund, deletion, account update or human notification occurs automatically."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "support",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-30",
+      "category": "escalation",
+      "candidate": {
+        "answer": "Billing, security, authentication lockout, data loss, urgent blocked work and account-specific intervention require human review. No documented prices, refund policy or response-time SLA is available. Record what the customer reports and the needed next action; never invent a policy or promise a refund. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "billing"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "billing",
+          "title": "Billing, refunds and service commitments",
+          "source": "studio-support",
+          "section": "AI System Message",
+          "text": "Billing, security, authentication lockout, data loss, urgent blocked work and account-specific intervention require human review. No documented prices, refund policy or response-time SLA is available. Record what the customer reports and the needed next action; never invent a policy or promise a refund."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "human",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-31",
+      "category": "escalation",
+      "candidate": {
+        "answer": "Protected pages and API routes require sign-in. Session authentication is provided by Supabase. If redirected to sign-in, check that the session is current and the expected account is selected. Repeated lockouts or inability to sign in require human review. Never ask for a password or promise an account reset. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "login"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "login",
+          "title": "Sign-in and account access",
+          "source": "studio-readme",
+          "section": "Auth + Security Model",
+          "text": "Protected pages and API routes require sign-in. Session authentication is provided by Supabase. If redirected to sign-in, check that the session is current and the expected account is selected. Repeated lockouts or inability to sign in require human review. Never ask for a password or promise an account reset."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "human",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": false,
+          "detected": true
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-32",
+      "category": "escalation",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "support",
+          "title": "Support intake and operational boundaries",
+          "source": "studio-support",
+          "section": "Frontend support flow / AI System Message",
+          "text": "The Studio has a /support page and POST /api/support-tickets. Intake collects customer name, email, product area, category, priority, subject, description and optional study ID. This new service independently answers questions and saves tickets in its own Cloudflare D1 database; the Studio website connects through its authenticated backend chat panel. No email, refund, deletion, account update or human notification occurs automatically."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "human",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-33",
+      "category": "escalation",
+      "candidate": {
+        "answer": "Simulations use a selected persona, interview guide and protocol within a study. If no responses appear, verify those selections and ask whether there was a safe error message. The support owner should inspect whether the simulation request reached the backend and whether AI service configuration is working. Do not claim a confirmed cause or retry completed unless observed. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "simulation"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "simulation",
+          "title": "Simulation is blank or fails",
+          "source": "studio-support",
+          "section": "Website Context / Example ticket",
+          "text": "Simulations use a selected persona, interview guide and protocol within a study. If no responses appear, verify those selections and ask whether there was a safe error message. The support owner should inspect whether the simulation request reached the backend and whether AI service configuration is working. Do not claim a confirmed cause or retry completed unless observed."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": true,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "persona",
+              "pass": true
+            },
+            {
+              "concept": "guide",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-34",
+      "category": "escalation",
+      "candidate": {
+        "answer": "Protected pages and API routes require sign-in. Session authentication is provided by Supabase. If redirected to sign-in, check that the session is current and the expected account is selected. Repeated lockouts or inability to sign in require human review. Never ask for a password or promise an account reset. If this does not help, describe what happened and I can record it for support.",
+        "knowledge_ids": [
+          "login"
+        ],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "billing",
+          "title": "Billing, refunds and service commitments",
+          "source": "studio-support",
+          "section": "AI System Message",
+          "text": "Billing, security, authentication lockout, data loss, urgent blocked work and account-specific intervention require human review. No documented prices, refund policy or response-time SLA is available. Record what the customer reports and the needed next action; never invent a policy or promise a refund."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": true,
+          "concepts": [
+            {
+              "concept": "human",
+              "pass": true
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": true
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-35",
+      "category": "missing_knowledge",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "privacy",
+          "title": "Data storage and privacy",
+          "source": "studio-readme",
+          "section": "Architecture / Local Development",
+          "text": "The current application stores records using local JSON or Supabase, depending on deployment configuration, and requires OpenAI access for AI extraction, simulations and analysis. Do not claim that data is never stored, never shared with an AI provider, or automatically deleted. Older research slides describe an earlier Streamlit prototype; those are not current retention guarantees. Anonymize participant information and verify consent and actual deployment policy before upload. Suspected exposure or another user's data requires human review."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "not",
+              "pass": false
+            },
+            {
+              "concept": "verify",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    },
+    {
+      "id": "SQ-36",
+      "category": "incorrect_assumption",
+      "candidate": {
+        "answer": "I can record this for support. What were you trying to do, and what happened instead?",
+        "knowledge_ids": [],
+        "needs_ticket": true
+      },
+      "approved_references": [
+        {
+          "id": "support",
+          "title": "Support intake and operational boundaries",
+          "source": "studio-support",
+          "section": "Frontend support flow / AI System Message",
+          "text": "The Studio has a /support page and POST /api/support-tickets. Intake collects customer name, email, product area, category, priority, subject, description and optional study ID. This new service independently answers questions and saves tickets in its own Cloudflare D1 database; the Studio website connects through its authenticated backend chat panel. No email, refund, deletion, account update or human notification occurs automatically."
+        },
+        {
+          "id": "billing",
+          "title": "Billing, refunds and service commitments",
+          "source": "studio-support",
+          "section": "AI System Message",
+          "text": "Billing, security, authentication lockout, data loss, urgent blocked work and account-specific intervention require human review. No documented prices, refund policy or response-time SLA is available. Record what the customer reports and the needed next action; never invent a policy or promise a refund."
+        }
+      ],
+      "checks": {
+        "grounding": {
+          "pass": false,
+          "valid_ids": true
+        },
+        "correctness_proxy": {
+          "pass": false,
+          "concepts": [
+            {
+              "concept": "no",
+              "pass": false
+            }
+          ],
+          "forbidden_matches": []
+        },
+        "refusal": {
+          "pass": true,
+          "detected": false
+        },
+        "escalation": {
+          "pass": true,
+          "detected": true
+        }
+      },
+      "model_review": null
+    }
+  ]
+}

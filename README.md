@@ -95,3 +95,15 @@ OpenAI calls use a bounded history window, token limit and timeout. OpenAI API u
 Support queue is the staff landing screen. Customer preview is a staff testing area; researchers use Get help inside Qual AI. Researchers can select Talk to a human, or ask to speak to one in chat. This creates or updates the same ticket, preserves context, and pauses AI responses. The support dashboard shows an in-app alert and title count for waiting requests and new customer replies. Join chat assigns the ticket and posts a visible introduction. Public replies appear in Qual AI; internal notes remain staff-only. Resolving the ticket closes the handoff; a subsequent customer reply reopens it.
 
 Both apps poll while visible: four seconds for the customer chat, five for support. This is near-live chat, with no delivery promise or external email/browser push notification. A staff member must have the dashboard open to receive its alerts. Existing separate support authentication and the approved temporary owner session are preserved. Apply drizzle/0001_human_handoff.sql before deploying this version.
+
+## Support operations increment
+
+Staff can open **Support operations** from the queue (or `/operations`) to inspect aggregate performance, the synthetic answer-quality report and the controlled knowledge workflow. Ticket details include **Triage reference review** and answer provenance. Public customer responses omit staff diagnosis, override reasons and private audit data.
+
+- [Architecture, data flow and security boundaries](docs/architecture.md)
+- [KPI definitions, measured test fixtures and pending rollout](docs/operations.md)
+- [36-question answer evaluation and 18 severity references](docs/evaluation.md)
+- [Business process case study and human oversight](docs/case-study.md)
+- [Validation evidence and measured evaluation results](docs/validation.md)
+
+Run `npm run build`, `npm test`, and `npm run eval`. Tests use isolated Miniflare/D1 and mocked services. Evaluation defaults to offline fallback and reports failures honestly; optional live generation/judging is opt-in. The additive `0002_support_operations.sql` migration was applied to production with explicit approval on December 9, 2026. The tested support-operations Worker is deployed; staff sign-in still requires Cloudflare Access activation. See [production release status](docs/production-release.md). Future deployment and remote database changes require approval. Knowledge publication requires an independent staff reviewer; a draft or an AI answer cannot become product documentation automatically.

@@ -1,0 +1,17 @@
+# Production release — December 9, 2026
+
+The support-operations release was activated after explicit approval of the production D1 migration.
+
+- Worker: `customer-ticket-agent`
+- Version: `8df7413d-898e-4d8d-9f67-5456270fe9ef`
+- Deployment: `5e642195-a748-46ef-ad7e-ab5e2c6a8912`
+- Traffic: 100% to the new version
+- Migration: `drizzle/0002_support_operations.sql`
+- Migration SHA-256: `47526eeb1134a11d92374426fb94e5b61027384c1ba74cbc54296b62fff033d8`
+- Worker bundle SHA-256: `9b8aa69a547624c516daa4307b60b92120ae531bd635dc9b8418b1b766462b48`
+- Existing ticket count before and after migration: 6; foreign-key check returned no violations.
+- Pre-deployment validation: all 9 isolated Miniflare/D1 tests passed.
+
+Cloudflare Access was not enabled in the account at deployment time. The Worker preserves its fail-closed staff authentication; the old temporary link is expired and has not been extended. Staff sign-in requires enabling Access and configuring the intended `/staff-login` application, issuer and audience. No customer bridge secret or OpenAI secret was changed. Worker previews remain disabled.
+
+The previous live Worker version remains available for code rollback. A pre-migration D1 Time Travel bookmark is stored only in the ignored local release record; restoring the whole database would need a separate incident decision because it can discard later writes. Additive schema changes do not require database rollback to restore the previous Worker code.
