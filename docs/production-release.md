@@ -21,3 +21,7 @@ The previous live Worker version remains available for code rollback. A pre-migr
 The account owner activated Zero Trust Free and explicitly approved email-code authentication for `anthonybaptiste00@gmail.com`. The owner-only reusable Allow policy is attached to the self-hosted application at `customer-ticket-agent.antbap23.workers.dev/staff-login`, with eight-hour sessions. The Worker now verifies issuer `https://fancy-snowflake-3081.cloudflareaccess.com` and the application's real audience. The customer bridge remains outside the Access application's path, global deny-unmatched requests remains disabled, and Worker previews remain disabled. Existing D1, OpenAI and bridge bindings were preserved.
 
 Settings deployment: `04a000f6-09f3-467a-8431-9e0809d6155d`; Worker version: `24b6221c-d7b6-4961-98c6-c8902293f9e9`. End-to-end owner login requires the owner to complete their email code; configuration alone is not evidence of a successful staff session.
+
+## End-to-end staff verification — December 13, 2026
+
+The owner completed the email code successfully. The live support queue identified the session as Support owner. Performance analytics, the 36-case answer-quality report and the controlled knowledge workflow loaded with the staff session. The health endpoint returned `ok`. A customer-bridge request without its separate service credential was rejected even with the staff browser session, confirming the two authorization paths remain separate. Verification used read-only views and did not alter existing tickets or publish knowledge.
