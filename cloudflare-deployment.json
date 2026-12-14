@@ -21,6 +21,16 @@
       "type": "plain_text",
       "name": "OPENAI_MODEL",
       "text": "gpt-6-luna"
+    },
+    {
+      "type": "plain_text",
+      "name": "SUPPORT_AUTH_DOMAIN",
+      "text": "fancy-snowflake-3081.cloudflareaccess.com"
+    },
+    {
+      "type": "plain_text",
+      "name": "SUPPORT_ACCESS_AUD",
+      "text": "7eb53ba1d6bdc04db33e2ffe685d0231c21a8bd3e484911c1f974d3d2b49c056"
     }
   ],
   "observability": {
@@ -32,6 +42,7 @@
     "traces": {
       "enabled": true,
       "head_sampling_rate": 0.1
-    }
+    },
+    "redact_query_string": true
   }
 }

@@ -1,17 +1,40 @@
 {
-  "organization": {"name":"Qual AI Support","session_duration":"8h"},
+  "organization": {
+    "name": "Qual AI Support",
+    "session_duration": "8h"
+  },
   "plan": "Free only; do not select a paid subscription",
-  "identity_provider": {"name":"Support email codes","type":"onetimepin","config":{}},
+  "identity_provider": {
+    "name": "Qual AI support email codes",
+    "type": "onetimepin",
+    "config": {},
+    "id": "eedb53b3-5ccc-4d8a-a126-c73bc38280ae"
+  },
   "application": {
-    "name":"Qual AI Support staff login",
-    "type":"self_hosted",
-    "domain":"customer-ticket-agent.antbap23.workers.dev/staff-login",
-    "session_duration":"8h"
+    "name": "Qual AI Support staff login",
+    "type": "self_hosted",
+    "domain": "customer-ticket-agent.antbap23.workers.dev/staff-login",
+    "session_duration": "8h",
+    "id": "030870af-8684-418e-b72e-89b83d20dd09",
+    "aud": "7eb53ba1d6bdc04db33e2ffe685d0231c21a8bd3e484911c1f974d3d2b49c056",
+    "allowed_idps": [
+      "eedb53b3-5ccc-4d8a-a126-c73bc38280ae"
+    ]
   },
   "policy": {
-    "name":"Approved support staff",
-    "decision":"allow",
-    "include":[{"email":{"email":"anthonybaptiste00@gmail.com"}}]
+    "name": "Qual AI approved support owner",
+    "decision": "allow",
+    "include": [
+      {
+        "email": {
+          "email": "anthonybaptiste00@gmail.com"
+        }
+      }
+    ],
+    "id": "8b80b0d9-88a4-41af-97d2-74ada140ad64",
+    "reusable": true
   },
-  "scope": "Only the support-staff login route. No account-wide deny policy, no researcher-app changes, no changes to other Workers. Customer bridge remains protected by its existing server secret."
+  "scope": "Only the support-staff login route. No account-wide deny policy, no researcher-app changes, no changes to other Workers. Customer bridge remains protected by its existing server secret.",
+  "status": "configured",
+  "auth_domain": "fancy-snowflake-3081.cloudflareaccess.com"
 }

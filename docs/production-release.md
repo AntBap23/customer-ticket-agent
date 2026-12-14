@@ -15,3 +15,9 @@ The support-operations release was activated after explicit approval of the prod
 Cloudflare Access was not enabled in the account at deployment time. The Worker preserves its fail-closed staff authentication; the old temporary link is expired and has not been extended. Staff sign-in requires enabling Access and configuring the intended `/staff-login` application, issuer and audience. No customer bridge secret or OpenAI secret was changed. Worker previews remain disabled.
 
 The previous live Worker version remains available for code rollback. A pre-migration D1 Time Travel bookmark is stored only in the ignored local release record; restoring the whole database would need a separate incident decision because it can discard later writes. Additive schema changes do not require database rollback to restore the previous Worker code.
+
+## Staff Access activated — December 13, 2026
+
+The account owner activated Zero Trust Free and explicitly approved email-code authentication for `anthonybaptiste00@gmail.com`. The owner-only reusable Allow policy is attached to the self-hosted application at `customer-ticket-agent.antbap23.workers.dev/staff-login`, with eight-hour sessions. The Worker now verifies issuer `https://fancy-snowflake-3081.cloudflareaccess.com` and the application's real audience. The customer bridge remains outside the Access application's path, global deny-unmatched requests remains disabled, and Worker previews remain disabled. Existing D1, OpenAI and bridge bindings were preserved.
+
+Settings deployment: `04a000f6-09f3-467a-8431-9e0809d6155d`; Worker version: `24b6221c-d7b6-4961-98c6-c8902293f9e9`. End-to-end owner login requires the owner to complete their email code; configuration alone is not evidence of a successful staff session.
