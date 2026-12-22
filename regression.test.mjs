@@ -48,6 +48,24 @@ async function setup(options={}){
  return {mf,db,call,conversation,customerId};
 }
 
+test('a customer reply returns a waiting ticket to the staff queue exactly once',async()=>{
+ const {mf,db,call,conversation}=await setup();try{
+ const conv=await conversation();
+ const first=await call('messages','customer','POST',{conversation_id:conv,request_id:crypto.randomUUID(),message:'Please connect me to a human',request_human:true});
+ assert.equal(first.status,200);
+ const id=first.data.ticket_id,t=(await call('tickets/'+id)).data.ticket;
+ const waiting=await call('tickets/'+id,'author','PATCH',{version:t.version,status:'waiting_on_customer',severity:t.severity,assignee:'Support',note:'Which browser are you using?',internal:false});
+ assert.equal(waiting.status,200);
+ const reply={conversation_id:conv,request_id:crypto.randomUUID(),message:'I am using Safari.'};
+ const result=await call('messages','customer','POST',reply);
+ assert.equal(result.status,200);assert.equal(result.data.answer,null);assert.equal(result.data.handoff_state,'active');
+ assert.deepEqual((await call('messages','customer','POST',reply)).data,result.data);
+ const updated=(await call('tickets/'+id)).data.ticket;
+ assert.equal(updated.status,'in_progress');assert.equal(updated.handoff_state,'active');
+ assert.equal((await db.prepare('SELECT count(*) n FROM messages WHERE conversation_id=? AND content=?').bind(conv,reply.message).first()).n,1);
+ }finally{await mf.dispose();}
+});
+
 test('D1 operations: real timings, privacy, review audit, handoff/reopen and concurrency',async()=>{
  const {mf,db,call,conversation}=await setup();try{
  for(const path of ['operations','knowledge','evaluation'])assert.equal((await call(path,'customer')).status,403);
